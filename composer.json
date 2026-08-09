@@ -2,7 +2,11 @@
     "name": "innmind/mutable",
     "type": "library",
     "description": "Mutable data structures",
-    "keywords": ["mutable", "data", "structure"],
+    "keywords": [
+        "mutable",
+        "data",
+        "structure"
+    ],
     "homepage": "http://github.com/innmind/mutable",
     "license": "MIT",
     "authors": [
