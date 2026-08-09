@@ -21,3 +21,4 @@ Available structures:
 - `Innmind\Mutable\Ring` Circle through a fixed sequence of data in an infinite loop
 - `Innmind\Mutable\Set`
 - `Innmind\Mutable\Stack` LIFO queue
+- `Innmind\Mutable\Toggle`
