@@ -47,6 +47,7 @@ final class Ring
         $value = Maybe::just(\current($this->data));
         \next($this->data);
 
+        /** @psalm-suppress DocblockTypeContradiction */
         if (\is_null(\key($this->data))) {
             \reset($this->data);
         }
